@@ -4,7 +4,9 @@
 \usepackage{color,graphicx}
 \usepackage{etex}
 \usepackage{textcomp}
-\usepackage[main=british, russian]{babel}
+\usepackage[main=british]{babel}
+% \babelfont[chinese]{rm}{Noto Serif CJK SC}
+% \babelfont[chinese]{sf}{Noto Serif CJK SC}
 \usepackage[autostyle]{csquotes}
 \usepackage[usenames,dvipsnames]{xcolor}
 \usepackage{titlesec}
@@ -72,7 +74,7 @@
 \newcommand\doi[1]{\href{https://doi.org/#1}{\aiDoi}}
 
 \newcommand*{\publistbasestyle}{unified}
-\usepackage[bibstyle=publist, marginyear=true, plnumbered=false, boldyear=false, date=year, maxbibnames=50, autolang=hyphen, sorting=ddnt, issueandeditor=true]{biblatex}
+\usepackage[bibstyle=publist, marginyear=true, plnumbered=false, hlyear=false, date=year, maxbibnames=50, autolang=hyphen, sorting=ddnt, issueandeditor=true]{biblatex}
 \plauthorname[Pavel]{Iosad}
 
 \renewcommand*\plmarginyear[1]{%
@@ -177,6 +179,7 @@ Examiner: \href{http://www.philol.msu.ru/~ruslang/about/employee/knyazev.s.v/}{P
 \printbibliography[heading=none]
 
 \subsection*{Book reviews}
+\yearblock[2025]{Albert, Aviad. 2023. A model of sonority based on pitch intelligibility. Berlin: Language Science Press. \emph{Voprosy jazykoznanija}, 2025/4, 157--164. \doi{10.31857/0373-658X.2025.4.157-164}}
 \yearblock[2019]{Zimmermann, Eva. 2017. Morphological length and prosodically defective morphemes (Oxford Studies in Phonology and Phonetics 1). Oxford: Oxford University Press. \emph{Journal of Linguistics} 55(2), 467--471. \doi{10.1017/S0022226719000021}}
 \yearblock[2018]{Pater, Joe and John J.~McCarthy (eds.). 2016. \textit{Harmonic Grammar and Harmonic Serialism}. London: Continuum. \emph{Voprosy jazykoznanija}, 2018/1, 138--147. \doi{10.31857/S0373658X0003705-4}}
 \yearblock[2017]{Wmffre, Iwan. 2013. \textit{The qualities and origins of the Welsh vowel} \ipa{[ɨ]}. Berlin: Curach Bhán Publications. \textit{Celtica} 29: 315--326.}
@@ -254,10 +257,10 @@ Examiner: \href{http://www.philol.msu.ru/~ruslang/about/employee/knyazev.s.v/}{P
 
 \yearblock[2015--2019]{Jade Jørgen Sandstedt. \emph{Feature specifications and contrast in vowel harmony: The orthography and phonology of Old Norwegian vowel harmony} (with Patrick Honeybone). Examiners: Odd Einar Haugen, Marc van Oostendorp, Warren Maguire. Winner of the Philological Society's Robins Prize. Current post: associate professor (\textit{førsteamanuensis}) in Nordic linguistics, Volda University College.}
 \yearblock[2015--2020]{Christopher Lewin (Celtic \&{} Scottish Studies). \emph{Aspects of the historical phonology of Manx} (with Will Lamb). Examiners: Roibeard Ó~Maolalaigh, Warren Maguire. Winner of the Societas Celtologica Europaea's Kaspar Zeuss Prize for best PhD dissertation in Celtic Studies (2020).}
+\yearblock[2022--2025]{Iris Kamil. \emph{Intention, aspect, and argument structure: The morphosyntax and morphosemantics of the Akkadian verb} (with Itamar Kastner)}
 \yearblock[2019--]{Jakub Musil. \emph{Vowel insertion in the Gaelic languages} (with Warren Maguire and Will Lamb)}
 \yearblock[2021--]{Anna Laoide-Kemp. \emph{The morphology of Celtic initial consonant mutations} (with Peter Ackema)}
 \yearblock[2022--]{Brandon Kieffer. \emph{The historical phonology of Great Lakes Bantu languages} (with Patrick Honeybone and Benjamin Molineaux)}
-\yearblock[2022--]{Iris Kamil. \emph{Historical morphology of Akkadian} (with Itamar Kastner)}
 \yearblock[2023--]{Daithí Knowles. \emph{History of Achill Irish} (with Peadar Ó~Muircheartaigh)}
 \yearblock[2024--]{Ekaterina Medvedeva. \emph{Stress in Modern Russian} (with Eva Zimmermann; external supervisor, University of Leipzig)}
 \section{Computer skills}
