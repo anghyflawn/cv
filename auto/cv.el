@@ -6,7 +6,7 @@
    (TeX-add-to-alist 'LaTeX-provided-class-options
                      '(("article" "a4paper" "12pt")))
    (TeX-add-to-alist 'LaTeX-provided-package-options
-                     '(("geometry" "margin=2.54cm" "left=3.5cm" "marginparwidth=3.5cm" "marginparsep=3mm" "heightrounded") ("parskip" "") ("color" "") ("graphicx" "") ("etex" "") ("textcomp" "") ("babel" "main=british" "russian" "chinese") ("csquotes" "autostyle") ("xcolor" "usenames" "dvipsnames") ("titlesec" "") ("calc" "") ("multicol" "") ("etoolbox" "") ("hyperref" "") ("hyphenat" "") ("fontawesome" "") ("academicons" "") ("newunicodechar" "") ("ulem" "normalem") ("luatextra" "") ("biblatex" "bibstyle=publist" "marginyear=true" "plnumbered=false" "boldyear=false" "date=year" "maxbibnames=50" "autolang=hyphen" "sorting=ddnt" "issueandeditor=true" "hlyear=false")))
+                     '(("geometry" "margin=2.54cm" "left=3.5cm" "marginparwidth=3.5cm" "marginparsep=3mm" "heightrounded") ("parskip" "") ("color" "") ("graphicx" "") ("etex" "") ("textcomp" "") ("babel" "main=british") ("csquotes" "autostyle") ("xcolor" "usenames" "dvipsnames") ("titlesec" "") ("calc" "") ("multicol" "") ("etoolbox" "") ("hyperref" "") ("hyphenat" "") ("fontawesome" "") ("academicons" "") ("newunicodechar" "") ("ulem" "normalem") ("luatextra" "") ("biblatex" "bibstyle=publist" "marginyear=true" "plnumbered=false" "hlyear=false" "date=year" "maxbibnames=50" "autolang=hyphen" "sorting=ddnt" "issueandeditor=true")))
    (add-to-list 'LaTeX-verbatim-macros-with-braces-local "hyperref")
    (add-to-list 'LaTeX-verbatim-macros-with-braces-local "hyperimage")
    (add-to-list 'LaTeX-verbatim-macros-with-braces-local "hyperbaseurl")
@@ -52,12 +52,16 @@
     "textdemibold"
     "publistbasestyle")
    (LaTeX-add-labels
+    "sec:external-teaching"
     "sec:university-ulster"
     "sec:university-tromso"
     "sec:phd-supervision"
     "sec:service")
    (LaTeX-add-lengths
     "blockwidth")
+   (LaTeX-add-babel-babelfonts
+    "rm"
+    "sf")
    (LaTeX-add-fontspec-newfontcmds
     "displayfont"
     "titlefont"
