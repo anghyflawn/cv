@@ -7,6 +7,12 @@
 \usepackage[main=british]{babel}
 \babelfont[chinese]{rm}{Noto Serif CJK SC}
 \babelfont[chinese]{sf}{Noto Serif CJK SC}
+\babelfont{rm}[ItalicFont=Elstob-Italic,Weight=400,OpticalSize=12,
+ItalicFeatures={Slant=4},BoldFont={*},BoldFeatures={Weight=800},
+BoldItalicFont=Elstob-Italic,BoldItalicFeatures={Weight=800,Slant=4},Numbers=OldStyle]{Elstob}
+\babelfont{sf}[Scale=MatchLowercase]{TT Marxiana Elzevir}
+\babelfont{tt}[Scale=MatchLowercase]{Iosevka}
+\babelfont[*cyrillic]{rm}{Minion 3}
 \usepackage[autostyle]{csquotes}
 \usepackage[usenames,dvipsnames]{xcolor}
 \usepackage{titlesec}
@@ -37,13 +43,11 @@
 % \DeclareTextFontCommand\textdemibold\demiboldfont
 % \setsansfont[Scale=MatchLowercase]{Iosevka Aile}
 % \setmonofont[Scale=MatchLowercase]{Iosevka SS01}
-\setmainfont[ItalicFont={TT Marxiana Antiqua Italic}]{TT Marxiana Antiqua}
+% \setmainfont[ItalicFont={TT Marxiana Antiqua Italic}]{TT Marxiana Antiqua}
 \newfontfamily\displayfont{TT Marxiana Grotesque}
 \newfontfamily\titlefont{Bodoni PT Display Bold}
 \newfontfamily\demiboldfont{TT Marxiana Grotesque}
 \DeclareTextFontCommand\textdemibold\demiboldfont
-\setsansfont[Scale=MatchLowercase]{TT Marxiana Elzevir}
-\setmonofont[Scale=MatchLowercase]{Iosevka}
 \providecommand\ipa[1]{#1}
 \newunicodechar{ɨ}{\sout{i}}
 \newunicodechar{ĭ}{i}
@@ -97,6 +101,7 @@
   {\href{https://doi.org/#1}{\aiDoi\iffieldundef{oa}{}{~\aiOpenAccess}}}
   {\nolinkurl{https://doi.org/#1}}}
 
+\DeclareFieldFormat*[article]{number}{\iffieldundef{volume}{}{(#1)}}
 \hyphenation{A-lek-san-dro-vich Man-ches-ter Teang-eolaíocht mor-pho-phon-o-lo-gy}
 
 \begin{document}
@@ -206,13 +211,13 @@ Examiner: \href{http://www.philol.msu.ru/~ruslang/about/employee/knyazev.s.v/}{P
 \section{Teaching}
 
   \subsection{University of Edinburgh}
-  \yearblock[Pre-Honours]{Linguistics and English Language 1A (data analysis component with Graeme Trousdale; course organizer 2022/2023--2024/2025)}
+  \yearblock[Pre-Honours]{Linguistics and English Language 1A (data analysis component with Graeme Trousdale; course organizer 2022/2023--2024/2025, 2026--)}
   \yearblock{Linguistics and English Language 1B (phonology; historical linguistics)}
   \yearblock{LEL2D: Cross-Linguistic Variation: Limits and Theories (phonology component; course organizer 2015/16--2020/2021)}
   \yearblock{LEL2E: Structure and History of European Languages (Indo-European; Celtic; phonology; non-Indo-European languages of Europe)}
   \yearblock{Linguistics and Gaelic Language (phonology; language change)}
   \yearblock[Honours]{Dialects of English in Britain and Ireland}
-  \yearblock{Structure of a Language (course organizer). Languages covered: Ukrainian (2022/2023)}
+  \yearblock{Structure of a Language (course organizer). Languages covered: Ukrainian (2022/2023), Classical Ethiopic (2026/2027)}
   \yearblock{Language Contact and the History of English (course organizer)}
   \yearblock{Celtic Linguistics (course organizer)}
   \yearblock{Celtic, English, and Norse in Contact (course organizer; discontinued)}
@@ -305,7 +310,7 @@ Examiner: \href{http://www.philol.msu.ru/~ruslang/about/employee/knyazev.s.v/}{P
 Abstracts: Moscow Student Conference in Linguistics, Old World Conference in Phonology, GLOW*, International Congress of Linguists, NELS*, Norwegian Graduate Student Conference in Linguistics and Philology, SinFonIJa, Annual Meeting on Phonology*, Formal Approaches to Slavic Linguistics, Speech Prosody\\
 Proceedings: \emph{Formal Description of Slavic Languages}*, \emph{Going Romance}\\
 Papers in edited volumes: John Benjamins, Oxford University Press\\
-Grant proposals: NSF-AHRC, DFG-AHRC joint programmes; Riksbankens Jubileumsfond (Sweden); National Science Centre (Poland)*; Israel Science Foundation; Czech Science Centre\\
+Grant proposals: NSF-AHRC, DFG-AHRC joint programmes; Riksbankens Jubileumsfond (Sweden)*; National Science Centre (Poland)*; Israel Science Foundation; Czech Science Centre\\
 Book manuscripts and proposals: Cambridge University Press*, Palgrave Macmillan, Routledge*, Edinburgh University Press*, Österreichische Akademie der Wissenschaften, Oxford University Press*\\
 Other: LAGB Siewerska Prize competition entries}
 \block{Conference organization}{20th International Conference on English Historical Linguistics (member of organizing committee)\\
@@ -327,7 +332,7 @@ The Edinburgh Symposium on Historical Phonology (local organizer)\\
 
 \section{Membership in professional organizations}
 \block{2015--present}{The Scottish Society for Northern Studies}
-\block{2012--present}{The Philological Society}
+\block{2012--present}{The Philological Society; member of Council (2026--)}
 \block{2009--present}{Societas Celtologica Europaea}
 
 \section{Service}
@@ -336,7 +341,7 @@ The Edinburgh Symposium on Historical Phonology (local organizer)\\
 \block{2017--2019}{Senior Tutor and Deputy Director of Undergraduate Studies, School of Philosophy, Psychology and Language Sciences}
 \block{2019--2021}{Director of Undergraduate Studies, School of Philosophy, Psychology and Language Sciences}
 \block{2023--2024}{Director of Students, School of Philosophy, Psychology and Language Sciences}
-
+\block{2026--}{Deputy Director of Teaching, School of Philosophy, Psychology and Language Sciences}
 \vfill{
 \hrulefill
 
